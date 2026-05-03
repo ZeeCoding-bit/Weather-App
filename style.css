@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sky container */
+#sky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+@keyframes moveCloud {
+  from {
+    transform: translateX(-250px);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+/* Cloud style */
+.cloud {
+  width: 200px;
+  height: 60px;
+  background: #fff;
+  border-radius: 50px;
+  position: absolute;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.cloud::before {
+  width: 100px;
+  height: 100px;
+  top: -50px;
+  left: 20px;
+}
+
+.cloud::after {
+  width: 120px;
+  height: 120px;
+  top: -60px;
+  right: 20px;
+}
+
+/* App UI */
+.app {
+  position: relative;
+  z-index: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.weather {
+  margin-top: 20px;
+}
